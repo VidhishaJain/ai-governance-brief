@@ -24,6 +24,8 @@ The agent runs as a scheduled Claude task every Tuesday and Friday morning. Each
 - **Deadlines**: live consultations and dates in the next 30 days
 - **My take**: left empty for my own views
 
+A real brief, exactly as the agent wrote it: [examples/brief-2026-11-13.md](examples/brief-2026-11-13.md). The last item under "What's still open" in that brief became [a post on my blog](https://vidhishajain.github.io/2026/11/who-pays-when-an-ai-key-is-stolen/).
+
 ## Stack
 
 | Part | What it does | How it connects |
