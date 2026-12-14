@@ -2,8 +2,6 @@
 
 A scheduled AI agent that tracks AI policy, regulation and major AI developments around the world, and turns them into a short, one-page brief twice a week.
 
-Built with Claude, without writing a single line of code.
-
 ## How it works
 
 The agent runs as a scheduled Claude task every Tuesday and Friday morning. Each run goes end to end with no one watching:
